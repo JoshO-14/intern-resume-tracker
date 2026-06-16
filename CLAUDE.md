@@ -42,25 +42,29 @@ This stack supports CRUD operations, authentication, database management, and AI
 
 ## Commands
 
-_Update these once the project structure is scaffolded._
-
-**Frontend (React)**
+**Frontend (React + TypeScript)**
 ```bash
 cd frontend
-npm install        # install dependencies
-npm run dev        # start dev server
-npm run build      # production build
-npm run lint       # lint
+npm install          # install dependencies
+npm run dev          # start dev server (http://localhost:5173)
+npm run build        # production build (type-checks first)
+npm run lint         # lint
 ```
 
 **Backend (FastAPI)**
 ```bash
 cd backend
-pip install -r requirements.txt   # install dependencies
-uvicorn main:app --reload          # start dev server
-pytest                             # run all tests
-pytest tests/test_foo.py           # run a single test file
+python -m venv .venv
+.venv\Scripts\activate          # Windows
+# source .venv/bin/activate     # macOS/Linux
+pip install -r requirements.txt
+uvicorn main:app --reload       # start dev server (http://localhost:8000)
+# API docs at http://localhost:8000/docs
+pytest                          # run all tests
+pytest tests/test_foo.py        # run a single test file
 ```
+
+Both servers must be running for the frontend to connect to the backend.
 
 ## Architecture
 

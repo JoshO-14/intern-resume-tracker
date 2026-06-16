@@ -1,0 +1,23 @@
+# Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Backend
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# Environment
+.env
+
+# Local SQLite database (dev only; production uses PostgreSQL)
+*.db
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+
+# Database
+sqlalchemy          # ORM: lets us write Python classes instead of raw SQL
+alembic             # Migration tool: tracks and applies database schema changes over time
+psycopg2-binary     # PostgreSQL driver: SQLAlchemy needs this to connect to PostgreSQL
+
+# Authentication
+# Password hashing uses Python's built-in hashlib (PBKDF2-HMAC-SHA256) — no extra package needed.
+python-jose[cryptography]  # JWT: creates and verifies signed tokens used for session auth
+
+# Validation
+pydantic[email]     # Adds email format validation to Pydantic schemas
